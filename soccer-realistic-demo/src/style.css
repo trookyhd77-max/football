@@ -1,0 +1,4 @@
+html,body,#root{height:100%;}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:linear-gradient(#87CEEB,#0a2342);} 
+.controls{position: absolute; left: 16px; top: 12px; color: white; font-weight:600; text-shadow:0 2px 6px rgba(0,0,0,0.7);}
+.hud{position:absolute;right:16px;top:12px;color:white;text-shadow:0 2px 6px rgba(0,0,0,0.7);}
